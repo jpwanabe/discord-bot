@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@cubecoders/ampapi": "^1.0.1",
+    "mysql2": "^3.14.1",
+    "rcon-client": "^4.2.5"
+  }
+}

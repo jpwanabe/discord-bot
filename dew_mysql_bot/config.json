@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "server1/LinkedPlayers.json",
+    "server2/LinkedPlayers.json"
+  ],
+  "mysql": {
+    "host": "",
+    "user": "",
+    "password": "",
+    "database": ""
+  }
+}

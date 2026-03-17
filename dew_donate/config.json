@@ -1,0 +1,20 @@
+
+  {
+    "token": "Bot token for discord bot here",
+    "guildId": "Server ID here",
+    "channelId": "Channel to post",
+	"donationUrl": "Url posted at end of embed",
+    "mysql": {
+      "host": "",
+      "user": "",
+      "password": "",
+      "database": ""
+    },
+    "rankRoleMap": {
+      "This role is for someone who used to donate.": "0",
+      "Discord role ids": "1",
+      "Discord role ids": "2",
+      "Discord role ids": "3"
+    }
+  }
+

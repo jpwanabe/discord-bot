@@ -1,0 +1,30 @@
+{
+  "mysql": {
+    "host": "",
+    "user": "",
+    "password": "",
+    "database": ""
+  },
+  "instances": [
+    {
+      "name":         "Server1",
+      "host":         "Server1 ip",
+      "rconPort":     rconport1,
+      "rconPassword": "pass1"
+    },
+    {
+      "name":         "Server2",
+      "host":         "Server2 ip",
+      "rconPort":     rconport12,
+      "rconPassword": "pass2"
+    }
+  ],
+  "commandDelayMs": 1500,
+ 
+  "rankNames": {
+    "0": "rank 0 is the no longer donator rank. Set this to something",
+    "1": "donate1",
+    "2": "donate2",
+    "3": "donate3"
+  }
+}
